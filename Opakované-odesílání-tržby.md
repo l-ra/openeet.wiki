@@ -7,7 +7,6 @@ Generuje se pro hlavicku pro kazde odeslani nova hodnota dat_odesl, a uuid_zprav
   2. odeslani - prvni_zaslani=0, dat_odesl=aktualniCas2, uuid_zpravy=uid2 
   3. odeslani - prvni_zaslani=0, dat_odesl=aktualniCas3, uuid_zpravy=uid3 
   4. odeslani - prvni_zaslani=0, dat_odesl=aktualniCas4, uuid_zpravy=uid4 
-  N. odeslani - prvni_zaslani=0, dat_odesl=aktualniCasN, uuid_zpravy=uidN 
 
 Je tento pristup spravny? Datova cast trzby se v tomto pripade nemeni. 
 
