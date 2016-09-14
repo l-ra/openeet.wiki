@@ -1,3 +1,5 @@
+Credit: https://github.com/l-ra/openeet/issues/4#issuecomment-246625250
+
  **Metodický dotaz**
 
 Dotaz: Dotaz: dobry den, mate vypracovanou metodiku pro možnost zaslat v určitých situacích požadované údaje o tržbách přijatých v době poruchy jednou sumární částkou. Jedná se právě o situace, kdy je během poruchy přijato velké množství tržeb a požadavek k jejich jednotlivému zaslání by byl pro podnikatele nereálný nebo nadměrně zatěžující ?
